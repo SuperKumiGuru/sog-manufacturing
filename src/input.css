@@ -1,0 +1,163 @@
+@import "tailwindcss";
+
+@source "../*.html";
+@source "../js/*.js";
+
+@theme {
+  --font-sans: "Schibsted Grotesk", "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", "Cascadia Mono", ui-monospace, monospace;
+
+  --color-paper: #f3f4f6;
+  --color-sheet: #fbfbfc;
+  --color-ink: #1b1c1f;
+  --color-mute: #51565f;
+  --color-rule: #d5d8de;
+  --color-mark: #5b4c8c;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  :target {
+    scroll-margin-top: 6rem;
+  }
+
+  ::selection {
+    background: #e4dff2;
+    color: #1b1c1f;
+  }
+
+  summary {
+    list-style: none;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+.jet-line,
+.jet-trace,
+.jet-hidden {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: butt;
+  stroke-linejoin: miter;
+  stroke-miterlimit: 2.2;
+  vector-effect: non-scaling-stroke;
+}
+
+.jet-line {
+  stroke-width: 1.4px;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+
+.jet-thin {
+  color: #8b9098;
+  stroke-width: 1.05px;
+}
+
+.jet-mark {
+  color: #5b4c8c;
+  stroke-width: 1.1px;
+}
+
+.jet-fade {
+  opacity: 0;
+}
+
+.jet-trace {
+  color: #5b4c8c;
+  stroke-width: 1.35px;
+  stroke-dasharray: 0.05 0.95;
+  opacity: 0;
+}
+
+.jet-hidden {
+  color: #51565f;
+  stroke-width: 0.8px;
+  stroke-dasharray: 5 3.5;
+  opacity: 0;
+}
+
+.jet-sketch.is-in .jet-line {
+  animation: jet-draw var(--dur, 1.15s) cubic-bezier(0.4, 0, 0.2, 1) var(--d, 0s) forwards;
+}
+
+.jet-sketch.is-in .jet-fade {
+  animation: jet-in 0.7s ease var(--d, 0s) forwards;
+}
+
+.jet-sketch.is-in .jet-trace {
+  animation: jet-in 0.4s ease 2.35s forwards, jet-run 12s linear 2.35s infinite;
+}
+
+.jet-sketch.is-in .jet-hidden {
+  animation: jet-in 0.5s ease var(--d, 1.35s) forwards;
+}
+
+@keyframes jet-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes jet-in {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes jet-run {
+  to {
+    stroke-dashoffset: -1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jet-line {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+
+  .jet-fade {
+    animation: none;
+    opacity: 1;
+  }
+
+  .jet-trace {
+    display: none;
+  }
+
+  .jet-hidden {
+    animation: none;
+    opacity: 1;
+  }
+}
+
+@media (scripting: none) {
+  .jet-line {
+    stroke-dashoffset: 0;
+  }
+
+  .jet-fade {
+    opacity: 1;
+  }
+
+  .jet-trace {
+    display: none;
+  }
+
+  .jet-hidden {
+    opacity: 1;
+  }
+}

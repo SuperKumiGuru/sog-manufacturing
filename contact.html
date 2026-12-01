@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | SOG Manufacturing</title>
+  <meta name="description" content="Write to SOG Manufacturing at info@sogmanufacturing.co.uk. Send a drawing, a model, or a sketch.">
+  <meta name="theme-color" content="#f3f4f6">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body class="bg-white font-sans text-ink antialiased">
+  <a href="#content" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:px-3 focus:py-2">Skip to content</a>
+
+  <header class="sticky top-0 z-20 border-b border-rule bg-paper">
+    <div class="mx-auto flex max-w-[1120px] items-center gap-5 px-5 py-3.5 sm:px-8">
+      <a href="index.html" class="flex shrink-0 items-center gap-3">
+        <svg viewBox="0 0 40 32" class="h-8 w-10" aria-hidden="true">
+          <rect x="1.2" y="5" width="37.6" height="22" fill="none" stroke="#1b1c1f" stroke-width="1.8"/>
+          <circle cx="13" cy="16" r="4.2" fill="none" stroke="#1b1c1f" stroke-width="1.8"/>
+          <circle cx="27" cy="16" r="4.2" fill="#5b4c8c"/>
+        </svg>
+        <span class="leading-none">
+          <span class="block text-[1.35rem] font-medium tracking-tight">SOG</span>
+          <span class="mt-1 block text-[0.95rem] text-mark">Manufacturing</span>
+        </span>
+      </a>
+      <p class="hidden border-l border-rule pl-5 text-[13px] leading-snug text-mute lg:block">
+        Drawing Office and Workshop.<br>United Kingdom.
+      </p>
+      <nav class="ml-auto hidden items-center gap-8 text-[15px] md:flex" aria-label="Primary">
+        <a href="capabilities.html" class="hover:text-mark">Capabilities</a>
+        <a href="about.html" class="hover:text-mark">About</a>
+        <a href="engineering.html" class="hover:text-mark">Engineering</a>
+        <a href="contact.html" class="text-mark" aria-current="page">Contact</a>
+      </nav>
+      <details class="ml-auto md:hidden">
+        <summary class="cursor-pointer px-1 py-2 text-[15px]">Menu</summary>
+        <nav class="absolute inset-x-0 top-full z-30 border-b border-rule bg-paper" aria-label="Primary">
+          <div class="mx-auto flex max-w-[1120px] flex-col px-5 py-1 sm:px-8">
+            <a class="border-b border-rule py-3 text-[15px]" href="capabilities.html">Capabilities</a>
+            <a class="border-b border-rule py-3 text-[15px]" href="about.html">About</a>
+            <a class="border-b border-rule py-3 text-[15px]" href="engineering.html">Engineering</a>
+            <a class="py-3 text-[15px] text-mark" href="contact.html" aria-current="page">Contact</a>
+          </div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="content">
+    <div class="mx-auto grid max-w-[1120px] gap-12 px-5 py-12 sm:px-8 sm:py-16 lg:grid-cols-12 lg:gap-16">
+      <div class="lg:col-span-5">
+        <h1 class="text-4xl font-medium tracking-tight sm:text-5xl">Send a Drawing</h1>
+        <div class="mt-5 space-y-4 text-[1.0625rem] leading-relaxed">
+          <p>Email is the reliable way to reach the workshop. Attach a STEP file, a PDF, or a photograph of a sketch. Say what the part has to do, how many you need now, and how many you expect later.</p>
+          <p>If you would rather be called, leave a number. If the job is outside the work we should take, we will say so.</p>
+        </div>
+        <p class="mt-6 text-[1.25rem]">
+          <a class="text-mark underline decoration-mark/30 underline-offset-[4px] hover:decoration-mark" href="mailto:info@sogmanufacturing.co.uk">info@sogmanufacturing.co.uk</a>
+        </p>
+        <p class="mt-6 max-w-sm text-[14px] leading-relaxed text-mute">
+          The form opens a message in your own email, addressed to that same inbox. It does not subscribe you to anything. There is no telephone number published, on purpose.
+        </p>
+      </div>
+
+      <form id="enquiry" class="lg:col-span-6 lg:col-start-7" action="mailto:info@sogmanufacturing.co.uk" method="post" enctype="text/plain">
+        <div class="border-t border-rule pt-4">
+          <p class="font-mono text-[12px] text-mark">Enquiry</p>
+        </div>
+
+        <div class="mt-5 grid gap-4 sm:grid-cols-2">
+          <div>
+            <label for="name" class="mb-1 block text-[13px] text-mute">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required class="w-full rounded-[2px] border border-rule bg-white px-3 py-2 text-[15px] outline-none focus:border-mark">
+          </div>
+          <div>
+            <label for="company" class="mb-1 block text-[13px] text-mute">Company, if any</label>
+            <input id="company" name="company" type="text" autocomplete="organization" class="w-full rounded-[2px] border border-rule bg-white px-3 py-2 text-[15px] outline-none focus:border-mark">
+          </div>
+          <div>
+            <label for="email" class="mb-1 block text-[13px] text-mute">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required class="w-full rounded-[2px] border border-rule bg-white px-3 py-2 text-[15px] outline-none focus:border-mark">
+          </div>
+          <div>
+            <label for="telephone" class="mb-1 block text-[13px] text-mute">Telephone, if you want a call</label>
+            <input id="telephone" name="telephone" type="tel" autocomplete="tel" class="w-full rounded-[2px] border border-rule bg-white px-3 py-2 text-[15px] outline-none focus:border-mark">
+          </div>
+        </div>
+
+        <div class="mt-4">
+          <label for="kind" class="mb-1 block text-[13px] text-mute">What the work is</label>
+          <div class="relative">
+            <select id="kind" name="kind" class="w-full appearance-none rounded-[2px] border border-rule bg-white px-3 py-2 pr-10 text-[15px] outline-none focus:border-mark">
+              <option>Not sure yet</option>
+              <option>3D Design</option>
+              <option>Building</option>
+              <option>3D Printing</option>
+              <option>CNC Machining</option>
+              <option>Rapid Prototyping</option>
+              <option>Large-Scale Manufacture</option>
+              <option>Full-Stack Development</option>
+            </select>
+            <span class="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-[11px] text-mark" aria-hidden="true">▼</span>
+          </div>
+        </div>
+
+        <div class="mt-4">
+          <label for="quantity" class="mb-1 block text-[13px] text-mute">Quantity now, and later if you know it</label>
+          <input id="quantity" name="quantity" type="text" class="w-full rounded-[2px] border border-rule bg-white px-3 py-2 text-[15px] outline-none focus:border-mark">
+        </div>
+
+        <div class="mt-4">
+          <label for="message" class="mb-1 block text-[13px] text-mute">What it has to do</label>
+          <textarea id="message" name="message" rows="6" required class="w-full resize-y rounded-[2px] border border-rule bg-white px-3 py-2 text-[15px] leading-relaxed outline-none focus:border-mark"></textarea>
+        </div>
+
+        <div class="mt-5 flex flex-wrap items-center gap-4">
+          <button type="submit" class="inline-flex items-center rounded-[2px] border border-mark bg-mark px-4 py-2 text-[15px] text-white transition-colors duration-150 hover:bg-white hover:text-mark">Send the Enquiry</button>
+          <p id="form-status" class="text-[14px] text-mute" role="status"></p>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="border-t border-rule">
+    <div class="mx-auto grid max-w-[1120px] gap-8 px-5 py-10 sm:px-8 md:grid-cols-3">
+      <div>
+        <p class="font-medium">SOG Manufacturing</p>
+        <p class="mt-1 text-[15px] text-mute">United Kingdom</p>
+      </div>
+      <nav class="text-[15px]" aria-label="Footer">
+        <a class="block hover:text-mark" href="capabilities.html">Capabilities</a>
+        <a class="mt-1.5 block hover:text-mark" href="about.html">About</a>
+        <a class="mt-1.5 block hover:text-mark" href="engineering.html">Engineering</a>
+        <a class="mt-1.5 block text-mark" href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <div class="text-[15px]">
+        <a class="text-mark underline decoration-mark/30 underline-offset-[3px] hover:decoration-mark" href="mailto:info@sogmanufacturing.co.uk">info@sogmanufacturing.co.uk</a>
+        <p class="mt-1.5 text-mute">sogmanufacturing.co.uk</p>
+      </div>
+    </div>
+    <div class="mx-auto max-w-[1120px] px-5 pb-8 sm:px-8">
+      <p class="text-[13px] text-mute">© 2026 SOG Manufacturing</p>
+    </div>
+  </footer>
+  <script src="js/enquiry.js" defer></script>
+</body>
+</html>
